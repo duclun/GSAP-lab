@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSAP Airplane Scroll Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+            <main>
+                <section class="hero">
+                    <h1>Scroll Down</h1>
+                    <p>to fly the paper airplane</p>
+                    <div class="scroll-indicator"></div>
+                </section>
+
+                <section class="scroll-smooth-breeze" data-block="scroll-smooth-breeze">
+                    <div class="container">
+                        <div class="grid">
+                            <div class="col col-tablet-8 col-desktop-7">
+                                <p class="heading-l">it’s like a gentle breeze</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="scroll-smooth-breeze__plane-wrap">
+                        <!-- Trail Paths (Literal GSAP Triple-Path) -->
+                        <div id="scroll-plane-path-core" class="scroll-smooth-breeze__plane-path">
+                            <svg viewBox="0 0 997 822" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke="url(#trail-gradient)" d="M-92 17.713c154.32 237.253 348.7 486.913 585.407 466.93 137.542-17.257 247.733-123.595 279.259-239.307 27.368-100.43-21.323-229.59-140.017-241.76-118.693-12.172-208.268 98.897-231.122 199.803-34.673 151.333 12.324 312.301 125.096 429.074C639.395 749.225 815.268 819.528 995 819" />
+                            </svg>
+                        </div>
+                        <div id="scroll-plane-path-top" class="scroll-smooth-breeze__plane-path scroll-smooth-breeze__plane-path--top">
+                            <svg viewBox="0 0 997 822" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke="url(#trail-gradient)" d="M-92 17.713c154.32 237.253 348.7 486.913 585.407 466.93 137.542-17.257 247.733-123.595 279.259-239.307 27.368-100.43-21.323-229.59-140.017-241.76-118.693-12.172-208.268 98.897-231.122 199.803-34.673 151.333 12.324 312.301 125.096 429.074C639.395 749.225 815.268 819.528 995 819" />
+                            </svg>
+                        </div>
+                        <div id="scroll-plane-path-bottom" class="scroll-smooth-breeze__plane-path scroll-smooth-breeze__plane-path--bottom">
+                            <svg viewBox="0 0 997 822" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke="url(#trail-gradient)" d="M-92 17.713c154.32 237.253 348.7 486.913 585.407 466.93 137.542-17.257 247.733-123.595 279.259-239.307 27.368-100.43-21.323-229.59-140.017-241.76-118.693-12.172-208.268 98.897-231.122 199.803-34.673 151.333 12.324 312.301 125.096 429.074C639.395 749.225 815.268 819.528 995 819" />
+                            </svg>
+                        </div>
+
+                        <!-- Literal Airplane (Extracted ID scroll-plane) -->
+                        <svg id="scroll-plane" class="scroll-smooth-breeze__plane" viewBox="0 0 309 152" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g class="plane-wing-top">
+                                <path fill="#F5A9FF" d="m82.78 35.086 215.877 94.559L79 92l3.78-56.914Z" opacity="0.3"></path>
+                                <path fill="url(#paint0_linear)" d="m82.78 35.086 215.877 94.559L79 92l3.78-56.914Z"></path>
+                                <path fill="url(#paint1_linear)" d="m82.781 35.085 52.044-23.564 163.833 118.123-215.877-94.56Z"></path>
+                            </g>
+                            <g class="plane-wing-bottom">
+                                <path fill="url(#paint2_linear)" d="M76.828 107.147 291.17 126.73l-216.516 4.229 2.175-23.812Z"></path>
+                                <path fill="url(#paint4_linear)" d="M298.777 130.425 1.903 103.302l53.998-44.957 242.876 72.08Z"></path>
+                            </g>
+                            <defs>
+                                <linearGradient id="paint0_linear" x1="154.5" x2="160.6" y1="48.8" y2="131.6" gradientUnits="userSpaceOnUse">
+                                    <stop offset=".199" stop-color="#6F4D70"></stop>
+                                    <stop offset="1" stop-color="#12195A"></stop>
+                                </linearGradient>
+                                <linearGradient id="paint1_linear" x1="66.6" x2="112.9" y1="2.0" y2="199" gradientUnits="userSpaceOnUse">
+                                    <stop offset=".27" stop-color="#FEC5FB"></stop>
+                                    <stop offset=".838" stop-color="#00BAE2"></stop>
+                                </linearGradient>
+                                <linearGradient id="paint2_linear" x1="76.8" x2="291.1" y1="107.1" y2="126.7" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0" stop-color="#2F3CC0"></stop>
+                                    <stop offset="1" stop-color="#FFD6EC"></stop>
+                                </linearGradient>
+                                <linearGradient id="paint4_linear" x1="1.9" x2="298.7" y1="103.3" y2="130.4" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0" stop-color="#0E100F"></stop>
+                                    <stop offset="1" stop-color="#FF96F9"></stop>
+                                </linearGradient>
+                                <linearGradient id="trail-gradient" x1="0%" y1="0%" x2="100%" y2="0%" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#FFD3FD" stop-opacity="0" />
+                                    <stop offset="50%" stop-color="#806EFF" stop-opacity="0.8" />
+                                    <stop offset="100%" stop-color="#806EFF" stop-opacity="0" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </section>
+
+                <section class="footer">
+                    <h2>Landed Safely.</h2>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <!-- GSAP Scripts (Local Libs for CORS bypass) -->
+    <script src="libs/gsap.min.js"></script>
+    <script src="libs/ScrollTrigger.min.js"></script>
+    <script src="libs/MotionPathPlugin.min.js"></script>
+    <script src="libs/DrawSVGPlugin.min.js"></script>
+    <script src="libs/ScrollSmoother.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

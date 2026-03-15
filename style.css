@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+    --bg-color: #0e100f;
+    --text-color: #fffce1;
+    --accent-color: #806EFF;
+    --font-mori: 'Mori', 'Inter', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-mori);
+    overflow-x: hidden;
+}
+
+/* ScrollSmoother Body Requirement */
+body {
+    height: auto;
+    overflow-x: hidden;
+}
+
+section {
+    position: relative;
+    width: 100%;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 84.87px;
+    font-weight: 700;
+    text-transform: lowercase;
+    margin-bottom: 1rem;
+}
+
+/* Literal GSAP Section Styles */
+.scroll-smooth-breeze { 
+    padding-top: max(4rem, min(3.02rem + 4.14vw, 8rem)); 
+    background-color: transparent; 
+    color: var(--text-color);
+    min-height: 1104px; /* Exact production height from GSAP site */
+}
+
+.scroll-smooth-breeze .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 2rem;
+}
+
+.scroll-smooth-breeze .heading-l { 
+    font-size: 84.87px; 
+    font-weight: 600; 
+    line-height: 1; 
+    max-width: 51.25rem; 
+    text-transform: lowercase;
+}
+
+.scroll-smooth-breeze__plane-wrap { 
+    position: relative; 
+    width: 80%; 
+    height: 800px; /* Essential for ScrollTrigger to have room to scrub */
+    margin-left: -15%; 
+    margin-top: -5rem; 
+    pointer-events: none; 
+}
+
+.scroll-smooth-breeze__plane { 
+    width: 169.85px; /* Literal GSAP production width */
+    height: auto; 
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.scroll-smooth-breeze__plane-path {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.scroll-smooth-breeze__plane-path svg {
+    width: 100%;
+    height: auto;
+}
+
+.scroll-smooth-breeze__plane-path path { 
+    stroke-width: 4px; 
+    stroke-linecap: round; 
+    fill: none;
+}
+
+.scroll-smooth-breeze__plane-path--top { 
+    left: 0.3125rem; 
+    top: -0.3125rem; 
+    opacity: 0.3; 
+}
+
+.scroll-smooth-breeze__plane-path--bottom { 
+    left: -0.3125rem; 
+    top: 0.3125rem; 
+    opacity: 0.3; 
+}
+
+.footer {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: var(--bg-color);
+}
+
+.footer h2 {
+    font-size: 84.87px;
+    opacity: 0.5;
+}

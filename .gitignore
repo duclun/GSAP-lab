@@ -1,0 +1,6 @@
+# GSAP Project Git Ignore
+libs/
+.gemini/
+node_modules/
+.DS_Store
+Thumbs.db
